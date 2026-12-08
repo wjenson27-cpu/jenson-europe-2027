@@ -4,7 +4,7 @@ var D=window.WORLD_MAP_DATA, root=document.getElementById('wm-root'); if(!D||!ro
 var NS='http://www.w3.org/2000/svg', T=D.travelers, C={}; T.forEach(function(t){C[t.id]=t.color});
 function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
 function fmt(n){return n.toLocaleString('en-US')}
-var startPins={GEG:'bk'};
+var startPins={GEG:'bk',OKC:'all'};
 function draw(m,box,opts){
   var svg=el('svg',{class:'wm-'+opts.key,viewBox:'0 0 '+m.w+' '+m.h,role:'img','aria-label':opts.label});
   var cid='wmclip'+opts.key; var defs=el('defs',{},svg); var cp=el('clipPath',{id:cid},defs); el('rect',{width:m.w,height:m.h},cp);
@@ -54,8 +54,8 @@ var html='<p class="wm-kicker">Where everyone starts &amp; every stop along the 
  T.map(function(t){return t.legs.filter(function(l){return l.status!=='confirmed'}).map(function(l){return '<li><b>'+t.name+'</b> · '+(D.pl[l.a]||'?')+' → '+(D.pl[l.b]||'?')+' ('+l.date+'): '+l.src+'</li>'}).join('')}).join('')+'</ul></div>';
 root.innerHTML=html;
 document.getElementById('wm-main').appendChild(draw(D.main,0,{key:'m',label:'Map from North America to Europe showing each traveler\'s flights',
-  pins:['GEG','SEA','LHR','FCO'],
-  lab:{GEG:[12,16,'start'],SEA:[-10,-12,'start'],LHR:[-10,-10,'end'],FCO:[-6,34,'end']},
+  pins:['GEG','SEA','OKC','LHR','FCO'],
+  lab:{GEG:[12,16,'start'],SEA:[-10,-12,'start'],OKC:[14,6,'start'],LHR:[-10,-10,'end'],FCO:[-6,34,'end']},
   title:[24,44,'The Jenson family, coast to coast to coast']}));
 document.getElementById('wm-med').appendChild(draw(D.med,0,{key:'c',label:'Cruise route map of the Mediterranean ports',
   pins:['CVV','NAP','MES','KAT','CFU','BAR','DBV','SPU','FCO'],
