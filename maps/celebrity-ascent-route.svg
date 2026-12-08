@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 840" width="100%" role="img" aria-labelledby="mapTitle mapDesc">
 <title id="mapTitle">Italy · Greece · Croatia — Celebrity Ascent cruise route</title>
-<desc id="mapDesc">Sail-order route: Civitavecchia (Rome), Messina, Katakolon (Olympia), Corfu, Split, Kotor, Dubrovnik, Naples. Celebrity Ascent, June 2027, booking 9491068.</desc>
+<desc id="mapDesc">Sail-order route: Civitavecchia (Rome), Messina, Katakolon (Olympia), Corfu, Split, Kotor, Dubrovnik, Naples. Celebrity Ascent, June 2027.</desc>
 <defs>
   <clipPath id="mapClip"><rect x="44" y="64" width="1012" height="694" rx="10"/></clipPath>
   <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
@@ -183,7 +183,7 @@
 </g>
 <g>
   <line x1="44" y1="821" x2="76" y2="821" stroke="#7a2e3a" stroke-width="2.3" stroke-dasharray="8 5.5"/>
-  <text class="foot" x="84" y="824">Sail order · booking #9491068 · Split → Kotor → Dubrovnik</text>
+  <text class="foot" x="84" y="824">Sail order · Split → Kotor → Dubrovnik</text>
   <text class="foot" x="1056" y="824" text-anchor="end">Equirectangular · Natural Earth 10m</text>
 </g>
 </svg>
