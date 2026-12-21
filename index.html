@@ -558,6 +558,7 @@ section.day,[id]{scroll-margin-top:4.6rem}
 .ready-pill strong,.flight-scan-card strong{display:block;color:var(--ink);font-family:var(--serif);font-size:1.05rem}
 .ready-pill span,.flight-scan-card span{display:block;color:#3f3a32;font-size:.88rem;margin-top:.2rem}
 .flight-scan-card .leg{margin-top:.45rem}
+.flight-scan-card .mono,.details .mono,.fact .mono{display:inline;overflow-wrap:anywhere;word-break:break-word;margin-top:0}
 .map-links a,.details a,.ship-controls button{
   display:inline-flex;align-items:center;min-height:44px;padding:.45rem .15rem;
 }
@@ -681,10 +682,10 @@ section.day,[id]{scroll-margin-top:4.6rem}
     <h2>Flights by traveler</h2>
     <p>A quick scan for travel days. Times are local.</p>
     <div class="flight-scan-grid">
-      <div class="flight-scan-card"><strong>Bill &amp; Kelli</strong><span class="leg">Out · May 28 Alaska + British Airways → London, then Jun 1 BA 548 LHR 7:35 am → FCO 11:05 am</span><span class="leg">Home · Jun 14 Delta FCO 12:20 pm → GEG 6:48 pm</span></div>
-      <div class="flight-scan-card"><strong>Asher &amp; Alexis</strong><span class="leg">Out · May 31 DL 3824 GEG 11:18 am → SEA, then DL 324 SEA 2:00 pm → FCO 10:10 am Jun 1</span><span class="leg">Home · Jun 14 Delta FCO 12:20 pm → GEG 6:48 pm</span></div>
-      <div class="flight-scan-card"><strong>Brooklyn</strong><span class="leg">Out · May 29 Southwest OKC → PHX → GEG, then May 31 DL 3830 GEG → SEA and DL 324 → FCO 10:10 am Jun 1</span><span class="leg">Home · Jun 14 DL 325 FCO 12:20 pm → SEA 3:30 pm, then Alaska SEA 6:24 pm → OKC 11:59 pm</span></div>
-      <div class="flight-scan-card"><strong>Carter</strong><span class="leg">Out · May 29 Southwest OKC → PHX → GEG, then May 31 DL 3830 GEG → SEA and DL 324 → FCO 10:10 am Jun 1</span><span class="leg">Home · Jun 14 DL 325 FCO 12:20 pm → SEA 3:30 pm, then Alaska AS 556 SEA 6:24 pm → OKC 11:59 pm</span></div>
+      <div class="flight-scan-card"><strong>Bill &amp; Kelli</strong><span class="leg">Out · May 28 Alaska <span class="mono">YZIJYD</span> + British Airways <span class="mono">XMUW9P</span> → London, then Jun 1 BA 548 LHR 7:35 am → FCO 11:05 am · <span class="mono">XOJU4G</span></span><span class="leg">Home · Jun 14 Delta FCO 12:20 pm → GEG 6:48 pm · <span class="mono">G8NWCX</span></span></div>
+      <div class="flight-scan-card"><strong>Asher &amp; Alexis</strong><span class="leg">Out · May 31 DL 3824 GEG 11:18 am → SEA, then DL 324 SEA 2:00 pm → FCO 10:10 am Jun 1 · <span class="mono">HV968Y</span></span><span class="leg">Home · Jun 14 Delta FCO 12:20 pm → GEG 6:48 pm · <span class="mono">G85YOM</span></span></div>
+      <div class="flight-scan-card"><strong>Brooklyn</strong><span class="leg">Out · May 29 Southwest OKC → PHX → GEG · <span class="mono">2F8GUM</span>, then May 31 DL 3830 GEG → SEA and DL 324 → FCO 10:10 am Jun 1 · <span class="mono">HA69VD</span></span><span class="leg">Home · Jun 14 DL 325 FCO 12:20 pm → SEA 3:30 pm · <span class="mono">G7G8LN</span>, then Alaska SEA 6:24 pm → OKC 11:59 pm · <span class="mono">YWLZVM</span></span></div>
+      <div class="flight-scan-card"><strong>Carter</strong><span class="leg">Out · May 29 Southwest OKC → PHX → GEG · <span class="mono">2F8GUM</span>, then May 31 DL 3830 GEG → SEA and DL 324 → FCO 10:10 am Jun 1 · <span class="mono">F6SIBE</span></span><span class="leg">Home · Jun 14 DL 325 FCO 12:20 pm → SEA 3:30 pm · <span class="mono">G6LGX5</span>, then Alaska AS 556 SEA 6:24 pm → OKC 11:59 pm · <span class="mono">WNCHRS</span></span></div>
     </div>
   </div>
   <div class="toc">
@@ -721,16 +722,16 @@ section.day,[id]{scroll-margin-top:4.6rem}
   <div class="day-body">
     <p class="blurb">Edge Series ship inaugurated Nov 29, 2023 (~3,260 double occupancy). Signature spaces: Magic Carpet, Rooftop Garden, Sunset Bar, The Retreat. Ten-night <em>Italy, Greece &amp; Croatia</em> from Rome (Civitavecchia) — package <span class="mono">AT10M397</span>, sail date 2027-06-04.</p>
     <div class="ship-facts">
-      <div class="fact"><div class="lbl">Stateroom · Bill &amp; Kelli</div><div class="val">11150 · Deck 11</div></div>
-      <div class="fact"><div class="lbl">Stateroom · Brooklyn &amp; Carter</div><div class="val">10173 · Deck 10 · Deluxe Inside</div></div>
-      <div class="fact"><div class="lbl">Stateroom · Alexis &amp; Asher</div><div class="val">11142 · Deck 11 · Deluxe Inside</div></div>
+      <div class="fact"><div class="lbl">Stateroom · Bill &amp; Kelli</div><div class="val">11150 · Deck 11<br /><span class="mono">#9491068</span></div></div>
+      <div class="fact"><div class="lbl">Stateroom · Brooklyn &amp; Carter</div><div class="val">10173 · Deck 10<br /><span class="mono">#931851</span></div></div>
+      <div class="fact"><div class="lbl">Stateroom · Alexis &amp; Asher</div><div class="val">11142 · Deck 11<br /><span class="mono">#8474698</span></div></div>
     </div>
     <div class="details">
       <h3>Staterooms &amp; onboard packages</h3>
       <ul>
-        <li><strong>Bill &amp; Kelli</strong> — stateroom 11150, Deck 11 · Ultimate Bundle (premium drinks + Wi-Fi) <span class="badge booked">Booked</span></li>
-        <li><strong>Brooklyn &amp; Carter</strong> — stateroom 10173, Deck 10, Deluxe Inside · dinner seating 6:00 pm <span class="badge booked">Booked</span></li>
-        <li><strong>Alexis &amp; Asher</strong> — stateroom 11142, Deck 11, Deluxe Inside · Celebrity Select dining <span class="badge booked">Booked</span></li>
+        <li><strong>Bill &amp; Kelli</strong> — booking <span class="mono">#9491068</span> · stateroom 11150, Deck 11 · Ultimate Bundle (premium drinks + Wi-Fi) <span class="badge booked">Booked</span></li>
+        <li><strong>Brooklyn &amp; Carter</strong> — booking <span class="mono">#931851</span> · stateroom 10173, Deck 10, Deluxe Inside · dinner seating 6:00 pm <span class="badge booked">Booked</span></li>
+        <li><strong>Alexis &amp; Asher</strong> — booking <span class="mono">#8474698</span> · stateroom 11142, Deck 11, Deluxe Inside · Celebrity Select dining <span class="badge booked">Booked</span></li>
         <li>Non-alcoholic drinks + premium Wi-Fi — Brooklyn, Carter, Alexis &amp; Asher <span class="badge booked">Booked</span></li>
         <li>Embarkation from noon · check-in window 11:30 am – 3:30 pm</li>
       </ul>
@@ -1020,8 +1021,8 @@ section.day,[id]{scroll-margin-top:4.6rem}
     <div class="details">
       <h3>Flights &amp; hotel</h3>
       <ul>
-        <li>Alaska + British Airways → London · <span class="badge booked">Booked</span></li>
-        <li>Conrad London St James · <span class="badge booked">Booked</span></li>
+        <li>Alaska <span class="mono">YZIJYD</span> + British Airways <span class="mono">XMUW9P</span> → London · <span class="badge booked">Booked</span></li>
+        <li>Hilton Conrad St. James · confirmation <span class="mono">#3484775280</span> · Bill &amp; Kelli · <span class="badge booked">Booked</span></li>
         <li>22–28 Broadway, London SW1H 0BH · across from St James’s Park Underground</li>
       </ul>
     </div>
@@ -1051,9 +1052,9 @@ section.day,[id]{scroll-margin-top:4.6rem}
     <div class="details">
       <h3>Confirmed</h3>
       <ul>
-        <li>Conrad London St James · May 29–Jun 1 · Bill &amp; Kelli · <span class="badge booked">Booked</span></li>
+        <li>Hilton Conrad St. James · May 29–Jun 1 · Bill &amp; Kelli · confirmation <span class="mono">#3484775280</span> · <span class="badge booked">Booked</span></li>
         <li>Kids fly to Rome on Delta via Seattle, <strong>Mon May 31</strong> (Brooklyn &amp; Carter from Oklahoma City via Spokane), landing in Rome <strong>Tue Jun 1, 10:10 am</strong> · <span class="badge booked">Booked</span></li>
-        <li><strong>Bill &amp; Kelli</strong> — British Airways BA 548 London Heathrow 7:35 am → Rome Fiumicino 11:05 am, Tue Jun 1 · Club Europe · <span class="badge booked">Booked</span></li>
+        <li><strong>Bill &amp; Kelli</strong> — British Airways BA 548 London Heathrow 7:35 am → Rome Fiumicino 11:05 am, Tue Jun 1 · Club Europe · confirmation <span class="mono">XOJU4G</span> · <span class="badge booked">Booked</span></li>
       </ul>
     </div>
     <div class="mapbox">
@@ -1116,21 +1117,21 @@ section.day,[id]{scroll-margin-top:4.6rem}
     <div class="details">
       <h3>Day-by-day</h3>
       <ul>
-        <li><strong>Hotels Jun 1–4</strong> — Bill &amp; Kelli: Hotel Indigo Rome – St. George, Via Giulia 62 · <span class="badge booked">Booked</span></li>
-        <li><strong>Hotels Jun 1–4</strong> — Kids (Brooklyn &amp; Carter, Asher &amp; Alexis): Hotel Residenza in Farnese, Via del Mascherone 59 · 2 rooms · ~9-minute walk from Hotel Indigo · <span class="badge booked">Booked</span></li>
-        <li><strong>Tue Jun 1</strong> — Arrive Rome · Gallo Tours Golf Cart Tour, 5:30 pm–8:30 pm · <span class="badge booked">Booked</span></li>
-        <li><strong>Wed Jun 2</strong> — Walks of Italy Private Vatican Express Tour, 4:30 pm–7:00 pm · <span class="badge booked">Booked</span></li>
-        <li><strong>Thu Jun 3</strong> — LIV Tours Colosseum w/ Super Sites, 8:00 am–12:00 pm · <span class="badge booked">Booked</span></li>
+        <li><strong>Hotels Jun 1–4</strong> — Bill &amp; Kelli: IHG Hotel Indigo Rome St. George, Via Giulia 62 · confirmation <span class="mono">#69797148</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Hotels Jun 1–4</strong> — Kids (Brooklyn &amp; Carter, Asher &amp; Alexis): Hotel Residenza in Farnese, Via del Mascherone 59 · 2 rooms · confirmation <span class="mono">ITAa5yssbjh-3408335</span> · ~9-minute walk from Hotel Indigo · <span class="badge booked">Booked</span></li>
+        <li><strong>Tue Jun 1</strong> — Arrive Rome · Gallo Tours Golf Cart Tour, 5:30 pm–8:30 pm · confirmation <span class="mono">GAL-99713891</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Wed Jun 2</strong> — Walks of Italy Private Vatican Express Tour, 4:30 pm–7:00 pm · confirmation <span class="mono">BG28X8TN</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Thu Jun 3</strong> — LIV Tours Colosseum w/ Super Sites, 8:00 am–12:00 pm · confirmation <span class="mono">704038</span> · <span class="badge booked">Booked</span></li>
       </ul>
     </div>
     <div class="details">
       <h3>Flights to Rome · Delta · Mon May 31 → Tue Jun 1</h3>
       <ul>
-        <li><strong>Brooklyn</strong> — Southwest WN 4579 Oklahoma City 5:45 pm → Phoenix 6:20 pm · WN 2761 Phoenix 7:10 pm → Spokane 9:50 pm, Sat May 29 · <span class="badge booked">Booked</span> — then DL 3830 Spokane 9:10 am → Seattle 10:42 am · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · <span class="badge booked">Booked</span></li>
-        <li><strong>Carter</strong> — Southwest WN 4579 Oklahoma City 5:45 pm → Phoenix 6:20 pm · WN 2761 Phoenix 7:10 pm → Spokane 9:50 pm, Sat May 29 · <span class="badge booked">Booked</span> — then DL 3830 Spokane 9:10 am → Seattle 10:42 am · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · <span class="badge booked">Booked</span></li>
-        <li><strong>Asher</strong> — DL 3824 Spokane 11:18 am → Seattle 12:45 pm · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · <span class="badge booked">Booked</span></li>
-        <li><strong>Alexis</strong> — DL 3824 Spokane 11:18 am → Seattle 12:45 pm · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · <span class="badge booked">Booked</span></li>
-        <li><strong>Bill &amp; Kelli</strong> — British Airways BA 548 London Heathrow 7:35 am → Rome Fiumicino 11:05 am, Tue Jun 1 · Club Europe · <span class="badge booked">Booked</span></li>
+        <li><strong>Brooklyn</strong> — Southwest WN 4579 Oklahoma City 5:45 pm → Phoenix 6:20 pm · WN 2761 Phoenix 7:10 pm → Spokane 9:50 pm, Sat May 29 · confirmation <span class="mono">2F8GUM</span> · <span class="badge booked">Booked</span> — then DL 3830 Spokane 9:10 am → Seattle 10:42 am · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · confirmation <span class="mono">HA69VD</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Carter</strong> — Southwest WN 4579 Oklahoma City 5:45 pm → Phoenix 6:20 pm · WN 2761 Phoenix 7:10 pm → Spokane 9:50 pm, Sat May 29 · confirmation <span class="mono">2F8GUM</span> · <span class="badge booked">Booked</span> — then DL 3830 Spokane 9:10 am → Seattle 10:42 am · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · confirmation <span class="mono">F6SIBE</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Asher</strong> — DL 3824 Spokane 11:18 am → Seattle 12:45 pm · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · confirmation <span class="mono">HV968Y</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Alexis</strong> — DL 3824 Spokane 11:18 am → Seattle 12:45 pm · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · confirmation <span class="mono">HV968Y</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Bill &amp; Kelli</strong> — British Airways BA 548 London Heathrow 7:35 am → Rome Fiumicino 11:05 am, Tue Jun 1 · Club Europe · confirmation <span class="mono">XOJU4G</span> · <span class="badge booked">Booked</span></li>
       </ul>
     </div>
     <div class="hotel-pair">
@@ -1193,7 +1194,9 @@ section.day,[id]{scroll-margin-top:4.6rem}
       <h3>Boarding</h3>
       <ul>
         <li>Celebrity Ascent embarkation from noon · check-in 11:30 am – 3:30 pm · <span class="badge booked">Booked</span></li>
-        <li>Staterooms: <span class="mono">11150</span> Bill &amp; Kelli (Deck 11) · <span class="mono">10173</span> Brooklyn &amp; Carter (Deck 10) · <span class="mono">11142</span> Alexis &amp; Asher (Deck 11)</li>
+        <li>Bill &amp; Kelli · booking <span class="mono">#9491068</span> · stateroom <span class="mono">11150</span> (Deck 11)</li>
+        <li>Brooklyn &amp; Carter · booking <span class="mono">#931851</span> · stateroom <span class="mono">10173</span> (Deck 10)</li>
+        <li>Alexis &amp; Asher · booking <span class="mono">#8474698</span> · stateroom <span class="mono">11142</span> (Deck 11)</li>
         <li>Sail <strong>5:00 pm</strong> · Port Mobility / Largo della Pace hub for shuttles</li>
         <li>Rome → port: Transfer to be arranged</li>
       </ul>
@@ -1247,7 +1250,7 @@ section.day,[id]{scroll-margin-top:4.6rem}
     <div class="details">
       <h3>Shore plan</h3>
       <ul>
-        <li>ItalyTours.EU Private Mt. Etna &amp; Taormina Tour, 10:50 am–8:00 pm · <span class="badge booked">Booked</span></li>
+        <li>ItalyTours.EU Private Mt. Etna &amp; Taormina Tour, 10:50 am–8:00 pm · confirmation <span class="mono">Jenson-ETNA-0605</span> · <span class="badge booked">Booked</span></li>
         <li>Celebrity timing: docked <strong>10:30 am – 8:30 pm</strong> · typically alongside (not tender)</li>
         <li>Taormina ~1–1.5 hr each way depending on traffic</li>
       </ul>
@@ -1338,7 +1341,7 @@ section.day,[id]{scroll-margin-top:4.6rem}
     <div class="details">
       <h3>Shore plan</h3>
       <ul>
-        <li>Niki Olympic Tours Private Olympia &amp; Wine Tasting, 8:30 am–2:30 pm · <span class="badge booked">Booked</span></li>
+        <li>Niki Olympic Tours Private Olympia &amp; Wine Tasting, 8:30 am–2:30 pm · Emailed Voucher · <span class="badge booked">Booked</span></li>
         <li>€550 cash due on the day of the tour</li>
         <li>Celebrity: docked <strong>8:00 am – 5:00 pm</strong> · village walkable; Olympia ~25–40 min by road</li>
       </ul>
@@ -1499,7 +1502,7 @@ section.day,[id]{scroll-margin-top:4.6rem}
     <div class="details">
       <h3>Shore plan</h3>
       <ul>
-        <li>Celebrity Cruises “Historic Kotor” Shore Excursion, 8:45 am–4:00 pm · <span class="badge booked">Booked</span></li>
+        <li>Celebrity Kotor Highlights, 8:45 am–4:00 pm · <span class="badge booked">Booked</span></li>
         <li>Celebrity: docked at Bar <strong>8:00 am – 6:00 pm</strong> · industrial port; shuttle common to town “zero point”</li>
         <li>Kotor is an excursion — not a walk from the pier</li>
       </ul>
@@ -1641,7 +1644,7 @@ section.day,[id]{scroll-margin-top:4.6rem}
     <div class="details">
       <h3>Shore plan</h3>
       <ul>
-        <li>ItalyTours.EU Private Pompeii, Sorrento &amp; Amalfi Coast Tour, 8:15 am–4:15 pm · <span class="badge booked">Booked</span></li>
+        <li>ItalyTours.EU Private Pompeii, Sorrento &amp; Amalfi Coast Tour, 8:15 am–4:15 pm · confirmation <span class="mono">Jenson-06-13-PSA</span> · <span class="badge booked">Booked</span></li>
         <li>Celebrity: docked <strong>7:00 am – 6:00 pm</strong> at Stazione Marittima · Amalfi roads are slow</li>
       </ul>
     </div>
@@ -1690,10 +1693,10 @@ section.day,[id]{scroll-margin-top:4.6rem}
     <div class="details">
       <h3>Flights home</h3>
       <ul>
-        <li><strong>Bill &amp; Kelli</strong> — Delta, Rome Fiumicino 12:20 pm → Spokane 6:48 pm, Mon Jun 14 · <span class="badge booked">Booked</span></li>
-        <li><strong>Asher &amp; Alexis</strong> — Delta, Rome Fiumicino 12:20 pm → Spokane 6:48 pm, Mon Jun 14 · <span class="badge booked">Booked</span></li>
-        <li><strong>Brooklyn</strong> — DL 325 Rome Fiumicino 12:20 pm → Seattle 3:30 pm, then Alaska Seattle 6:24 pm → Oklahoma City 11:59 pm · <span class="badge booked">Booked</span></li>
-        <li><strong>Carter</strong> — DL 325 Rome Fiumicino 12:20 pm → Seattle 3:30 pm, then Alaska AS 556 Seattle 6:24 pm → Oklahoma City 11:59 pm · <span class="badge booked">Booked</span></li>
+        <li><strong>Bill &amp; Kelli</strong> — Delta, Rome Fiumicino 12:20 pm → Spokane 6:48 pm, Mon Jun 14 · confirmation <span class="mono">G8NWCX</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Asher &amp; Alexis</strong> — Delta, Rome Fiumicino 12:20 pm → Spokane 6:48 pm, Mon Jun 14 · confirmation <span class="mono">G85YOM</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Brooklyn</strong> — DL 325 Rome Fiumicino 12:20 pm → Seattle 3:30 pm · confirmation <span class="mono">G7G8LN</span>, then Alaska Seattle 6:24 pm → Oklahoma City 11:59 pm · confirmation <span class="mono">YWLZVM</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Carter</strong> — DL 325 Rome Fiumicino 12:20 pm → Seattle 3:30 pm · confirmation <span class="mono">G6LGX5</span>, then Alaska AS 556 Seattle 6:24 pm → Oklahoma City 11:59 pm · confirmation <span class="mono">WNCHRS</span> · <span class="badge booked">Booked</span></li>
         <li>Allow buffer after 5:00 am arrival for luggage &amp; transfer to FCO</li>
       </ul>
     </div>
