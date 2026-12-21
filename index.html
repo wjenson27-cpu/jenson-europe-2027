@@ -3,7 +3,11 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
 <title>Jenson Europe 2027 — Celebrity Ascent Itinerary</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&family=Nunito+Sans:ital,opsz,wght@0,6..12,400..800;1,6..12,400&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
@@ -529,12 +533,75 @@ html.show-routemap .rm-flag{display:revert!important}
 html.show-routemap section.rm-flag{display:block!important}
 @media print{.topnav,.countdown-bar{position:static}}
 
+/* ===== Dec 19–21 polish: privacy, booked trip, mobile UX ===== */
+.countdown-bar{position:static;top:auto}
+section.day,[id]{scroll-margin-top:4.6rem}
+.brand-short{display:none}
+.badge.booked{background:#dceccf!important;color:#1e4d2b!important;border-color:#2f6b3a!important}
+.badge.diy{background:#d7ece8!important;color:#0f4a52!important;border-color:#17606b!important}
+.badge.transfer{background:#f3e2b8!important;color:#5c4308!important;border-color:#8a6410!important}
+.badge.tbd,.badge.hold{background:#efe6d4!important;color:#3f3a32!important;border-color:#6b6457!important}
+.trip-ready,.flights-scan{
+  margin-top:1.15rem;padding:1rem 1.15rem;border-radius:14px;
+  background:#f7ebcf;border:1.5px solid var(--line);
+}
+.trip-ready h2,.flights-scan h2{
+  margin:0 0 .55rem;font-family:var(--serif);font-size:1.25rem;color:var(--ink);font-weight:700;
+}
+.trip-ready p,.flights-scan p{margin:.2rem 0 .7rem;color:#34302b}
+.ready-grid,.flight-scan-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.65rem;
+}
+.ready-pill,.flight-scan-card{
+  background:#fffaf0;border:1.5px solid var(--line);border-radius:12px;padding:.75rem .85rem;
+}
+.ready-pill strong,.flight-scan-card strong{display:block;color:var(--ink);font-family:var(--serif);font-size:1.05rem}
+.ready-pill span,.flight-scan-card span{display:block;color:#3f3a32;font-size:.88rem;margin-top:.2rem}
+.flight-scan-card .leg{margin-top:.45rem}
+.flight-scan-card .mono,.details .mono,.fact .mono{display:inline;overflow-wrap:anywhere;word-break:break-word;margin-top:0}
+.map-links a,.details a,.ship-controls button{
+  display:inline-flex;align-items:center;min-height:44px;padding:.45rem .15rem;
+}
+.nav-jump select{min-height:44px;padding:.55rem 2rem .55rem .95rem}
+.tips-fold{
+  margin-top:1.15rem;border:1.5px solid var(--line);border-radius:14px;background:#fffaf0;overflow:hidden;
+}
+.tips-fold>summary{
+  cursor:pointer;list-style:none;padding:.85rem 1.05rem;min-height:44px;
+  font-family:var(--hand);font-size:1.3rem;font-weight:700;color:var(--sea);
+}
+.tips-fold>summary::-webkit-details-marker{display:none}
+.tips-fold>summary::after{content:" ▾";font-family:var(--sans);font-size:.9rem;color:var(--muted)}
+.tips-fold[open]>summary::after{content:" ▴"}
+.tips-fold .local-tips{margin:0;padding:0 1rem 1rem}
+.hotel-pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
+@media (max-width:780px){.hotel-pair{grid-template-columns:1fr}}
+@media (max-width:1100px){
+  .brand-full{display:none}
+  .brand-short{display:inline}
+  .brand{font-size:1.35rem!important;overflow:visible;text-overflow:clip;white-space:nowrap}
+}
+@media (max-width:720px){
+  .countdown-bar{position:static}
+  .cd-unit[data-u="sec"]{display:none!important;width:0;min-width:0;padding:0;border:0;overflow:hidden}
+  .cd-digits{gap:.28rem}
+  .cd-unit{min-width:2.35rem;padding:.22rem .28rem}
+  section.day,[id]{scroll-margin-top:4.8rem}
+  #routeSvg .label,#routeSvg .region,#routeSvg .foot,#routeSvg .subtitle{display:none}
+  .route-map-caption{font-size:.92rem}
+  .route-ports span{font-size:.92rem!important;padding:.45rem .8rem!important}
+}
+@media (max-width:380px){
+  .brand{font-size:1.2rem!important}
+  .cd-label{max-width:46%}
+}
+
 </style>
 </head>
 
 <body>
 <nav class="topnav"><div class="topnav-inner">
-  <div class="brand">Jenson · Europe 2027</div>
+  <div class="brand"><span class="brand-full">Jenson · Europe 2027</span><span class="brand-short">Europe 2027</span></div>
   <div class="nav-desktop">
     <a class="navlink" href="#overview">Overview</a>
     <a class="navlink" href="#ship">Ship</a>
@@ -547,7 +614,7 @@ html.show-routemap section.rm-flag{display:block!important}
     <a class="navlink" href="#katakolon">Olympia</a>
     <a class="navlink" href="#corfu">Corfu</a>
     <a class="navlink" href="#split">Split</a>
-    <a class="navlink" href="#bar">Kotor</a>
+    <a class="navlink" href="#bar">Kotor (Bar)</a>
     <a class="navlink" href="#dubrovnik">Dubrovnik</a>
     <a class="navlink" href="#sea2">Sea</a>
     <a class="navlink" href="#naples">Naples</a>
@@ -568,7 +635,7 @@ html.show-routemap section.rm-flag{display:block!important}
       <option value="#katakolon">Olympia</option>
       <option value="#corfu">Corfu</option>
       <option value="#split">Split</option>
-      <option value="#bar">Kotor</option>
+      <option value="#bar">Kotor (Bar)</option>
       <option value="#dubrovnik">Dubrovnik</option>
       <option value="#sea2">Sea day 2</option>
       <option value="#naples">Naples</option>
@@ -601,28 +668,40 @@ html.show-routemap section.rm-flag{display:block!important}
     <span class="chip"><strong>Disembark</strong> Mon Jun 14 · 5:00 am</span>
     <span class="chip"><strong>Staterooms</strong> 11150 Bill &amp; Kelli · 10173 Brooklyn &amp; Carter · 11142 Alexis &amp; Asher</span>
   </div>
-  <div class="open-items" id="open-items">
-    <h2>Open items</h2>
-    <ul>
-      <li>Confirm <strong>Civitavecchia transfer</strong> on embark day (still TBD)</li>
-      <li>Decide <strong>Messina / Etna</strong> hold ($795) vs DIY</li>
-      <li>Cabana holds: sea day + Dubrovnik (TBD)</li>
-      <li>Port candidates: Corfu / Split / Naples — confirm or release</li>
-    </ul>
+  <div class="trip-ready" id="trip-ready">
+    <h2>All Flights &amp; Tours Booked</h2>
+    <p>Every traveler is ticketed, both Rome hotels are confirmed, and the booked shore days are locked in. Corfu and Split stay open for a family DIY day.</p>
+    <div class="ready-grid">
+      <div class="ready-pill"><strong>Flights</strong><span>All 6 travelers · outbound and return booked</span></div>
+      <div class="ready-pill"><strong>Hotels</strong><span>Conrad London · Hotel Indigo · Residenza in Farnese</span></div>
+      <div class="ready-pill"><strong>Tours</strong><span>Rome, Messina, Olympia, Kotor, Dubrovnik, Naples</span></div>
+      <div class="ready-pill"><strong>Open days</strong><span>Corfu and Split · DIY / Open</span></div>
+    </div>
+  </div>
+  <div class="flights-scan" id="flights-scan">
+    <h2>Flights by traveler</h2>
+    <p>A quick scan for travel days. Times are local.</p>
+    <div class="flight-scan-grid">
+      <div class="flight-scan-card"><strong>Bill &amp; Kelli</strong><span class="leg">Out · May 28 Alaska <span class="mono">YZIJYD</span> + British Airways <span class="mono">XMUW9P</span> → London, then Jun 1 BA 548 LHR 7:35 am → FCO 11:05 am · <span class="mono">XOJU4G</span></span><span class="leg">Home · Jun 14 Delta FCO 12:20 pm → GEG 6:48 pm · <span class="mono">G8NWCX</span></span></div>
+      <div class="flight-scan-card"><strong>Asher &amp; Alexis</strong><span class="leg">Out · May 31 DL 3824 GEG 11:18 am → SEA, then DL 324 SEA 2:00 pm → FCO 10:10 am Jun 1 · <span class="mono">HV968Y</span></span><span class="leg">Home · Jun 14 Delta FCO 12:20 pm → GEG 6:48 pm · <span class="mono">G85YOM</span></span></div>
+      <div class="flight-scan-card"><strong>Brooklyn</strong><span class="leg">Out · May 29 Southwest OKC → PHX → GEG · <span class="mono">2F8GUM</span>, then May 31 DL 3830 GEG → SEA and DL 324 → FCO 10:10 am Jun 1 · <span class="mono">HA69VD</span></span><span class="leg">Home · Jun 14 DL 325 FCO 12:20 pm → SEA 3:30 pm · <span class="mono">G7G8LN</span>, then Alaska SEA 6:24 pm → OKC 11:59 pm · <span class="mono">YWLZVM</span></span></div>
+      <div class="flight-scan-card"><strong>Carter</strong><span class="leg">Out · May 29 Southwest OKC → PHX → GEG · <span class="mono">2F8GUM</span>, then May 31 DL 3830 GEG → SEA and DL 324 → FCO 10:10 am Jun 1 · <span class="mono">F6SIBE</span></span><span class="leg">Home · Jun 14 DL 325 FCO 12:20 pm → SEA 3:30 pm · <span class="mono">G6LGX5</span>, then Alaska AS 556 SEA 6:24 pm → OKC 11:59 pm · <span class="mono">WNCHRS</span></span></div>
+    </div>
   </div>
   <div class="toc">
-    <a href="#ship">Celebrity Ascent<span>Deck 11 · rooms · deck plans</span></a>
+    <a href="#ship">Celebrity Ascent<span>Staterooms · deck plans</span></a>
     <a class="rm-flag" href="#route-map">Cruise route map<span>Italy · Greece · Croatia</span></a>
     <a href="#world-map">Family world map<span>Who flies from where · ≈ miles</span></a>
+    <a href="#flights-scan">Flights by traveler<span>Outbound and return at a glance</span></a>
     <a href="#london">May 28–31 · London<span>Conrad St James</span></a>
-    <a href="#rome">Jun 1–3 · Rome<span>Indigo · Vatican · Colosseum</span></a>
+    <a href="#rome">Jun 1–3 · Rome<span>Indigo · Farnese · tours</span></a>
     <a href="#embark">Jun 4 · Embark<span>Civitavecchia sail-away</span></a>
     <a href="#messina">Jun 5 · Messina<span>Etna / Taormina</span></a>
     <a href="#katakolon">Jun 7 · Katakolon<span>Ancient Olympia</span></a>
-    <a href="#corfu">Jun 8 · Corfu<span>Paleokastritsa</span></a>
-    <a href="#split">Jun 9 · Split<span>Blue Lagoon / Trogir</span></a>
-    <a href="#bar">Jun 10 · Bar<span>Historic Kotor</span></a>
-    <a href="#dubrovnik">Jun 11 · Dubrovnik<span>Walls &amp; cable car</span></a>
+    <a href="#corfu">Jun 8 · Corfu<span>DIY / Open day</span></a>
+    <a href="#split">Jun 9 · Split<span>DIY / Open day</span></a>
+    <a href="#bar">Jun 10 · Kotor (Bar)<span>Historic Kotor</span></a>
+    <a href="#dubrovnik">Jun 11 · Dubrovnik<span>Walls &amp; Game of Thrones</span></a>
     <a href="#naples">Jun 13 · Naples<span>Pompeii / Amalfi</span></a>
     <a href="#home">Jun 14 · Home<span>Flights home by traveler</span></a>
   </div>
@@ -643,18 +722,18 @@ html.show-routemap section.rm-flag{display:block!important}
   <div class="day-body">
     <p class="blurb">Edge Series ship inaugurated Nov 29, 2023 (~3,260 double occupancy). Signature spaces: Magic Carpet, Rooftop Garden, Sunset Bar, The Retreat. Ten-night <em>Italy, Greece &amp; Croatia</em> from Rome (Civitavecchia) — package <span class="mono">AT10M397</span>, sail date 2027-06-04.</p>
     <div class="ship-facts">
-      <div class="fact"><div class="lbl">Stateroom · Bill &amp; Kelli</div><div class="val">11150 · Deck 11</div></div>
-      <div class="fact"><div class="lbl">Stateroom · Brooklyn &amp; Carter</div><div class="val">10173 · Deck 10 · Deluxe Inside</div></div>
-      <div class="fact"><div class="lbl">Stateroom · Alexis &amp; Asher</div><div class="val">11142 · Deck 11 · Deluxe Inside</div></div>
+      <div class="fact"><div class="lbl">Stateroom · Bill &amp; Kelli</div><div class="val">11150 · Deck 11<br /><span class="mono">#9491068</span></div></div>
+      <div class="fact"><div class="lbl">Stateroom · Brooklyn &amp; Carter</div><div class="val">10173 · Deck 10<br /><span class="mono">#931851</span></div></div>
+      <div class="fact"><div class="lbl">Stateroom · Alexis &amp; Asher</div><div class="val">11142 · Deck 11<br /><span class="mono">#8474698</span></div></div>
     </div>
     <div class="details">
       <h3>Staterooms &amp; onboard packages</h3>
       <ul>
-        <li><strong>Bill &amp; Kelli</strong> — stateroom 11150, Deck 11 · Ultimate Bundle (premium drinks + Wi-Fi) <span class="badge booked">Booked</span></li>
-        <li><strong>Brooklyn &amp; Carter</strong> — stateroom 10173, Deck 10, Deluxe Inside · dinner seating 6:00 pm</li>
-        <li><strong>Alexis &amp; Asher</strong> — stateroom 11142, Deck 11, Deluxe Inside · Celebrity Select dining</li>
+        <li><strong>Bill &amp; Kelli</strong> — booking <span class="mono">#9491068</span> · stateroom 11150, Deck 11 · Ultimate Bundle (premium drinks + Wi-Fi) <span class="badge booked">Booked</span></li>
+        <li><strong>Brooklyn &amp; Carter</strong> — booking <span class="mono">#931851</span> · stateroom 10173, Deck 10, Deluxe Inside · dinner seating 6:00 pm <span class="badge booked">Booked</span></li>
+        <li><strong>Alexis &amp; Asher</strong> — booking <span class="mono">#8474698</span> · stateroom 11142, Deck 11, Deluxe Inside · Celebrity Select dining <span class="badge booked">Booked</span></li>
         <li>Non-alcoholic drinks + premium Wi-Fi — Brooklyn, Carter, Alexis &amp; Asher <span class="badge booked">Booked</span></li>
-        <li>Check-in window on embark day: 11:30 am – 3:30 pm</li>
+        <li>Embarkation from noon · check-in window 11:30 am – 3:30 pm</li>
       </ul>
     </div>
     <div class="details">
@@ -664,12 +743,13 @@ html.show-routemap section.rm-flag{display:block!important}
         <li><a href="https://www.celebritycruises.com/cruise-ships/celebrity-ascent/deck-plans?profile=2362&amp;deck=11&amp;cabin=11142" target="_blank" rel="noopener">Interactive deck plan · cabin 11142 · Alexis &amp; Asher (Deck 11)</a></li>
         <li><a href="https://www.celebritycruises.com/cruise-ships/celebrity-ascent/deck-plans?profile=2362&amp;deck=10&amp;cabin=10173" target="_blank" rel="noopener">Interactive deck plan · cabin 10173 · Brooklyn &amp; Carter (Deck 10)</a></li>
         <li><a href="https://www.celebritycruises.com/cruise-ships/celebrity-ascent/deck-plans?profile=2362&amp;deck=11" target="_blank" rel="noopener">Deck 11 overview</a> · <a href="https://www.celebritycruises.com/cruise-ships/celebrity-ascent/deck-plans?profile=2362&amp;deck=10" target="_blank" rel="noopener">Deck 10 overview</a> · <a href="https://www.celebritycruises.com/content/dam/celebrity/pdf/deck-plan-/ascent/CEL_AscentDecks_2362.pdf" target="_blank" rel="noopener">Official PDF deck plans</a></li>
-        <li>Celebrity’s Dec 6 guest invoices list <strong>10173</strong> and <strong>11142</strong> as <strong>Deluxe Inside</strong> staterooms. Bill &amp; Kelli’s 11150 category isn’t on those invoices.</li>
         <li>Ship overview: <a href="https://www.celebritycruises.com/cruise-ships/celebrity-ascent" target="_blank" rel="noopener">celebritycruises.com/…/celebrity-ascent</a></li>
-        <li>Itinerary: <a href="https://www.celebritycruises.com/itinerary/10-night-italy-greece-croatia-cruise-from-rome-civitavecchia-on-ascent-AT10M397?packageCode=AT10M397&amp;sailDate=2027-06-04" target="_blank" rel="noopener">AT10M397 · 2027-06-04</a></li>
+        <li>Itinerary: <a href="https://www.celebritycruises.com/itinerary/10-night-italy-greece-croatia-cruise-from-rome-civitavecchia-on-ascent-AT10M397?packageCode=AT10M397&amp;sailDate=2027-06-04" target="_blank" rel="noopener">Celebrity Ascent · 2027-06-04</a></li>
       </ul>
     </div>
 <!-- tips:ship -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try onboard</h3><ul>
         <li>At least one <strong>specialty dining</strong> night as a family</li>
@@ -677,11 +757,12 @@ html.show-routemap section.rm-flag{display:block!important}
         <li>Sunset cocktails at <strong>Sunset Bar</strong> or Magic Carpet</li>
       </ul></div>
       <div class="tip-col miss"><h3>Ship tips</h3><ul>
-        <li>Walk Deck 11 to your cabins on embark day — learn the shortcuts</li>
+        <li>Walk your deck on embark day — learn the shortcuts to the Magic Carpet and Sunset Bar</li>
         <li>Download offline maps for ports (spotty cell in coves)</li>
         <li>Set a family muster / meeting spot for late returns</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -920,7 +1001,7 @@ html.show-routemap section.rm-flag{display:block!important}
   <div class="day-head">
     <div class="day-date">May 28 – Jun 14 · Everyone</div>
     <h2>Family world map</h2>
-    <div class="badges"><span class="badge booked">≈ miles</span><span class="badge tbd">Some legs TBD</span></div>
+    <div class="badges"><span class="badge booked">All flights booked</span><span class="badge booked">≈ miles</span></div>
   </div>
   <div class="day-body"><div class="wm" id="wm-root"><noscript>The family world map needs JavaScript.</noscript></div></div>
 </div>
@@ -940,8 +1021,8 @@ html.show-routemap section.rm-flag{display:block!important}
     <div class="details">
       <h3>Flights &amp; hotel</h3>
       <ul>
-        <li>Alaska + British Airways → London</li>
-        <li>Conrad London St James</li>
+        <li>Alaska <span class="mono">YZIJYD</span> + British Airways <span class="mono">XMUW9P</span> → London · <span class="badge booked">Booked</span></li>
+        <li>Hilton Conrad St. James · confirmation <span class="mono">#3484775280</span> · Bill &amp; Kelli · <span class="badge booked">Booked</span></li>
         <li>22–28 Broadway, London SW1H 0BH · across from St James’s Park Underground</li>
       </ul>
     </div>
@@ -954,7 +1035,7 @@ html.show-routemap section.rm-flag{display:block!important}
   <div class="day-head">
     <div class="day-date">Sat–Mon May 29–31, 2027 · London</div>
     <h2>Westminster &amp; St James</h2>
-    <div class="badges"><span class="badge booked">Hotel booked</span></div>
+    <div class="badges"><span class="badge booked">Booked</span></div>
   </div>
   <div class="day-body">
     <p class="blurb">Westminster and St James put you in walking distance of Big Ben, Westminster Abbey, St James’s Park, and Buckingham Palace—classic London power-corridor vibes with parks and river views rather than nightlife. The Conrad sits across from St James’s Park Underground, so day trips (Tower Bridge, museums, West End) are easy without fighting traffic. Early-summer evenings are long; a Thames-side walk at blue hour is the simplest “wow” moment.</p>
@@ -971,9 +1052,9 @@ html.show-routemap section.rm-flag{display:block!important}
     <div class="details">
       <h3>Confirmed</h3>
       <ul>
-        <li>Conrad London St James</li>
-        <li>Kids fly to Rome on Delta via Seattle, <strong>Mon May 31</strong> (Brooklyn &amp; Carter from Oklahoma City via Spokane), landing in Rome <strong>Tue Jun 1, 10:10 am</strong> (see flights below)</li>
-        <li><strong>Bill &amp; Kelli</strong> — British Airways BA 548 London Heathrow 7:35 am → Rome Fiumicino 11:05 am, Tue Jun 1 · Club Europe · <span class="badge booked">Booked</span></li>
+        <li>Hilton Conrad St. James · May 29–Jun 1 · Bill &amp; Kelli · confirmation <span class="mono">#3484775280</span> · <span class="badge booked">Booked</span></li>
+        <li>Kids fly to Rome on Delta via Seattle, <strong>Mon May 31</strong> (Brooklyn &amp; Carter from Oklahoma City via Spokane), landing in Rome <strong>Tue Jun 1, 10:10 am</strong> · <span class="badge booked">Booked</span></li>
+        <li><strong>Bill &amp; Kelli</strong> — British Airways BA 548 London Heathrow 7:35 am → Rome Fiumicino 11:05 am, Tue Jun 1 · Club Europe · confirmation <span class="mono">XOJU4G</span> · <span class="badge booked">Booked</span></li>
       </ul>
     </div>
     <div class="mapbox">
@@ -983,6 +1064,8 @@ html.show-routemap section.rm-flag{display:block!important}
       <div class="map-links">OpenStreetMap · <a href="https://www.google.com/maps/search/?api=1&amp;query=Conrad+London+St.+James,+22-28+Broadway,+London+SW1H+0BH" target="_blank" rel="noopener">Google Maps · Conrad St James</a></div>
     </div>
 <!-- tips:london -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try</h3><ul>
         <li><strong>Full English</strong> or a proper hotel breakfast before sightseeing</li>
@@ -999,6 +1082,7 @@ html.show-routemap section.rm-flag{display:block!important}
         <li>Pack a light layer — May evenings still cool</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -1007,11 +1091,11 @@ html.show-routemap section.rm-flag{display:block!important}
 <div class="day-card">
   <div class="day-head">
     <div class="day-date">Tue–Thu Jun 1–3, 2027 · Rome</div>
-    <h2>Hotel Indigo St. George</h2>
-    <div class="badges"><span class="badge booked">Hotel booked</span><span class="badge booked">Tours booked</span><span class="badge booked">LHR→FCO booked</span></div>
+    <h2>Rome · Indigo &amp; Farnese</h2>
+    <div class="badges"><span class="badge booked">Booked</span><span class="badge booked">Tours booked</span><span class="badge booked">LHR→FCO booked</span></div>
   </div>
   <div class="day-body">
-    <p class="blurb">The Indigo sits on historic Via Giulia near Castel Sant’Angelo—handy for Vatican Museums / St Peter’s (roughly 15–20 minutes on foot) and the Centro Storico. Expect a quieter Renaissance street vibe by night, then dense sightseeing by day. National holiday note on Jun 2 for the Vatican walk.</p>
+    <p class="blurb">Bill &amp; Kelli stay at Hotel Indigo Rome – St. George on historic Via Giulia. Brooklyn, Carter, Asher, and Alexis stay at Hotel Residenza in Farnese on Via del Mascherone, about a 9-minute walk away. Both sit near Castel Sant’Angelo, the Centro Storico, and an easy hop to the Vatican. National holiday note on Jun 2 for the Vatican walk.</p>
     <div class="grid2">
       <figure class="photo">
         <img src="images/rome-indigo-area.jpg" alt="Castel Sant'Angelo at night" />
@@ -1031,30 +1115,42 @@ html.show-routemap section.rm-flag{display:block!important}
       </figure>
     </div>
     <div class="details">
-      <h3>Day-by-day · confirmations only</h3>
+      <h3>Day-by-day</h3>
       <ul>
-        <li><strong>Tue Jun 1</strong> — Arrive Rome · Hotel Indigo St. George · Gallo golf cart (5:30 pm)</li>
-        <li><strong>Wed Jun 2</strong> — Vatican Express · Walks of Italy (national holiday)</li>
-        <li><strong>Thu Jun 3</strong> — Colosseum early entry + super sites · LIV</li>
+        <li><strong>Hotels Jun 1–4</strong> — Bill &amp; Kelli: IHG Hotel Indigo Rome St. George, Via Giulia 62 · confirmation <span class="mono">#69797148</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Hotels Jun 1–4</strong> — Kids (Brooklyn &amp; Carter, Asher &amp; Alexis): Hotel Residenza in Farnese, Via del Mascherone 59 · 2 rooms · confirmation <span class="mono">ITAa5yssbjh-3408335</span> · ~9-minute walk from Hotel Indigo · <span class="badge booked">Booked</span></li>
+        <li><strong>Tue Jun 1</strong> — Arrive Rome · Gallo Tours Golf Cart Tour, 5:30 pm–8:30 pm · confirmation <span class="mono">GAL-99713891</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Wed Jun 2</strong> — Walks of Italy Private Vatican Express Tour, 4:30 pm–7:00 pm · confirmation <span class="mono">BG28X8TN</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Thu Jun 3</strong> — LIV Tours Colosseum w/ Super Sites, 8:00 am–12:00 pm · confirmation <span class="mono">704038</span> · <span class="badge booked">Booked</span></li>
       </ul>
     </div>
     <div class="details">
       <h3>Flights to Rome · Delta · Mon May 31 → Tue Jun 1</h3>
       <ul>
-        <li><strong>Brooklyn</strong> — Southwest WN 4579 Oklahoma City 5:45 pm → Phoenix 6:20 pm · WN 2761 Phoenix 7:10 pm → Spokane 9:50 pm, Sat May 29 · <span class="badge booked">Booked</span> — then DL 3830 Spokane 9:10 am → Seattle 10:42 am · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · <span class="badge booked">Booked</span></li>
-        <li><strong>Carter</strong> — Southwest WN 4579 Oklahoma City 5:45 pm → Phoenix 6:20 pm · WN 2761 Phoenix 7:10 pm → Spokane 9:50 pm, Sat May 29 · <span class="badge booked">Booked</span> — then DL 3830 Spokane 9:10 am → Seattle 10:42 am · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · <span class="badge booked">Booked</span></li>
-        <li><strong>Asher</strong> — DL 3824 Spokane 11:18 am → Seattle 12:45 pm · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · <span class="badge booked">Booked</span></li>
-        <li><strong>Alexis</strong> — DL 3824 Spokane 11:18 am → Seattle 12:45 pm · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · <span class="badge booked">Booked</span></li>
-        <li><strong>Bill &amp; Kelli</strong> — British Airways BA 548 London Heathrow 7:35 am → Rome Fiumicino 11:05 am, Tue Jun 1 · Club Europe · <span class="badge booked">Booked</span></li>
+        <li><strong>Brooklyn</strong> — Southwest WN 4579 Oklahoma City 5:45 pm → Phoenix 6:20 pm · WN 2761 Phoenix 7:10 pm → Spokane 9:50 pm, Sat May 29 · confirmation <span class="mono">2F8GUM</span> · <span class="badge booked">Booked</span> — then DL 3830 Spokane 9:10 am → Seattle 10:42 am · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · confirmation <span class="mono">HA69VD</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Carter</strong> — Southwest WN 4579 Oklahoma City 5:45 pm → Phoenix 6:20 pm · WN 2761 Phoenix 7:10 pm → Spokane 9:50 pm, Sat May 29 · confirmation <span class="mono">2F8GUM</span> · <span class="badge booked">Booked</span> — then DL 3830 Spokane 9:10 am → Seattle 10:42 am · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · confirmation <span class="mono">F6SIBE</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Asher</strong> — DL 3824 Spokane 11:18 am → Seattle 12:45 pm · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · confirmation <span class="mono">HV968Y</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Alexis</strong> — DL 3824 Spokane 11:18 am → Seattle 12:45 pm · DL 324 Seattle 2:00 pm → Rome Fiumicino 10:10 am Tue Jun 1 · confirmation <span class="mono">HV968Y</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Bill &amp; Kelli</strong> — British Airways BA 548 London Heathrow 7:35 am → Rome Fiumicino 11:05 am, Tue Jun 1 · Club Europe · confirmation <span class="mono">XOJU4G</span> · <span class="badge booked">Booked</span></li>
       </ul>
     </div>
-    <div class="mapbox">
-      <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-        src="https://www.openstreetmap.org/export/embed.html?bbox=12.455%2C41.888%2C12.478%2C41.905&amp;layer=mapnik&amp;marker=41.897%2C12.466"
-        title="Hotel Indigo Rome St George area"></iframe>
-      <div class="map-links">OpenStreetMap · <a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Indigo+Rome+-+St.+George,+Via+Giulia+62,+Rome" target="_blank" rel="noopener">Google Maps · Indigo St. George</a></div>
+    <div class="hotel-pair">
+      <div class="mapbox">
+        <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=12.455%2C41.888%2C12.478%2C41.905&amp;layer=mapnik&amp;marker=41.897%2C12.466"
+          title="Hotel Indigo Rome St George area"></iframe>
+        <div class="map-links">Bill &amp; Kelli · OpenStreetMap · <a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Indigo+Rome+-+St.+George,+Via+Giulia+62,+Rome" target="_blank" rel="noopener">Google Maps · Hotel Indigo</a></div>
+      </div>
+      <div class="mapbox">
+        <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=12.462%2C41.890%2C12.478%2C41.900&amp;layer=mapnik&amp;marker=41.8946%2C12.4704"
+          title="Hotel Residenza in Farnese area"></iframe>
+        <div class="map-links">Kids · OpenStreetMap · <a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Residenza+in+Farnese,+Via+del+Mascherone+59,+Rome" target="_blank" rel="noopener">Google Maps · Residenza in Farnese</a></div>
+      </div>
     </div>
 <!-- tips:rome -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try</h3><ul>
         <li><strong>Cacio e pepe</strong> / carbonara / amatriciana — Roman pasta trinity</li>
@@ -1070,6 +1166,7 @@ html.show-routemap section.rm-flag{display:block!important}
         <li>Plan the <strong>Civitavecchia transfer</strong> day before embark (train or car)</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -1079,7 +1176,7 @@ html.show-routemap section.rm-flag{display:block!important}
   <div class="day-head">
     <div class="day-date">Fri Jun 4, 2027 · Embark · Departs 5:00 pm</div>
     <h2>Civitavecchia → Sail Away</h2>
-    <div class="badges"><span class="badge booked">Cruise booked</span><span class="badge tbd">Transfer TBD</span></div>
+    <div class="badges"><span class="badge booked">Booked</span><span class="badge transfer">Transfer to be arranged</span></div>
   </div>
   <div class="day-body">
     <p class="blurb">Civitavecchia is Rome’s working cruise gateway—less “destination,” more efficient embarkation. Michelangelo Fort and the harborfront are pleasant if you have spare hours, but most guests treat the day as luggage + check-in + sail-away. Celebrity lists departure at <strong>5:00 pm</strong>; arrive with buffer for security and boarding waves. Transfer from Rome is ~70–80 km / ~75–90 minutes by car.</p>
@@ -1096,10 +1193,12 @@ html.show-routemap section.rm-flag{display:block!important}
     <div class="details">
       <h3>Boarding</h3>
       <ul>
-        <li>Celebrity Ascent · package <span class="mono">AT10M397</span> · check-in 11:30 am – 3:30 pm</li>
-        <li>Staterooms: <span class="mono">11150</span> Bill &amp; Kelli (Deck 11) · <span class="mono">10173</span> Brooklyn &amp; Carter (Deck 10) · <span class="mono">11142</span> Alexis &amp; Asher (Deck 11)</li>
+        <li>Celebrity Ascent embarkation from noon · check-in 11:30 am – 3:30 pm · <span class="badge booked">Booked</span></li>
+        <li>Bill &amp; Kelli · booking <span class="mono">#9491068</span> · stateroom <span class="mono">11150</span> (Deck 11)</li>
+        <li>Brooklyn &amp; Carter · booking <span class="mono">#931851</span> · stateroom <span class="mono">10173</span> (Deck 10)</li>
+        <li>Alexis &amp; Asher · booking <span class="mono">#8474698</span> · stateroom <span class="mono">11142</span> (Deck 11)</li>
         <li>Sail <strong>5:00 pm</strong> · Port Mobility / Largo della Pace hub for shuttles</li>
-        <li>Hotel→port transfer: confirm with Indigo concierge (estimate on sheet; not locked)</li>
+        <li>Rome → port: Transfer to be arranged</li>
       </ul>
     </div>
     <div class="mapbox">
@@ -1109,6 +1208,8 @@ html.show-routemap section.rm-flag{display:block!important}
       <div class="map-links">OpenStreetMap · <a href="https://www.google.com/maps/search/?api=1&amp;query=Largo+della+Pace,+Civitavecchia" target="_blank" rel="noopener">Google Maps · Largo della Pace</a> · <a href="https://civitavecchia.portmobility.it/en/rct-cruise-terminal-port-civitavecchia" target="_blank" rel="noopener">Port Mobility</a></div>
     </div>
 <!-- tips:embark -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try</h3><ul>
         <li>Light lunch in town if you arrive early — <strong>seafood / pasta</strong> near the harbor</li>
@@ -1122,6 +1223,7 @@ html.show-routemap section.rm-flag{display:block!important}
         <li>Quick look at <strong>Forte Michelangelo</strong> only if time allows</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -1131,7 +1233,7 @@ html.show-routemap section.rm-flag{display:block!important}
   <div class="day-head">
     <div class="day-date">Sat Jun 5, 2027 · Docked 10:30 am – 8:30 pm</div>
     <h2>Messina · Etna &amp; Taormina</h2>
-    <div class="badges"><span class="badge hold">Hold $795</span></div>
+    <div class="badges"><span class="badge booked">Booked</span></div>
   </div>
   <div class="day-body">
     <p class="blurb">Messina is the Strait’s gateway—useful as a launchpad rather than a full-day town. Classic shore day: cliff-top <strong>Taormina</strong> (Greek theatre, Corso Umberto, Etna views) and/or <strong>Mount Etna</strong> lava landscapes. Expect a scenic but time-boxed day; the harbor itself is rebuilt/modern after earthquakes, with the Duomo and astronomical clock as the in-town highlight if you stay local.</p>
@@ -1148,7 +1250,7 @@ html.show-routemap section.rm-flag{display:block!important}
     <div class="details">
       <h3>Shore plan</h3>
       <ul>
-        <li>Private Etna/Taormina · ItalyTours.EU · <strong>HOLD $795</strong> (email hold — not marked fully paid on sheet)</li>
+        <li>ItalyTours.EU Private Mt. Etna &amp; Taormina Tour, 10:50 am–8:00 pm · confirmation <span class="mono">Jenson-ETNA-0605</span> · <span class="badge booked">Booked</span></li>
         <li>Celebrity timing: docked <strong>10:30 am – 8:30 pm</strong> · typically alongside (not tender)</li>
         <li>Taormina ~1–1.5 hr each way depending on traffic</li>
       </ul>
@@ -1160,6 +1262,8 @@ html.show-routemap section.rm-flag{display:block!important}
       <div class="map-links">OpenStreetMap · <a href="https://www.google.com/maps/search/?api=1&amp;query=Messina+cruise+terminal" target="_blank" rel="noopener">Google Maps · Messina cruise terminal</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Teatro+Antico+di+Taormina" target="_blank" rel="noopener">Taormina theatre</a></div>
     </div>
 <!-- tips:messina -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try</h3><ul>
         <li><strong>Arancini</strong> — Sicily’s iconic fried rice cones</li>
@@ -1175,6 +1279,7 @@ html.show-routemap section.rm-flag{display:block!important}
         <li>Return buffer — dock until <strong>8:30 pm</strong> but traffic bites</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -1184,10 +1289,10 @@ html.show-routemap section.rm-flag{display:block!important}
   <div class="day-head">
     <div class="day-date">Sun Jun 6, 2027 · At sea</div>
     <h2>Mediterranean Sea Day</h2>
-    <div class="badges"><span class="badge tbd">Cabana TBD</span></div>
+    <div class="badges"><span class="badge booked">Sea day</span></div>
   </div>
   <div class="day-body">
-    <p class="blurb">A classic Ionian/central Med transit day—blue water, soft horizons, and ship time. Use it to reset after Sicily: pool/Solarium, Rooftop Garden, spa, or a long lunch. On Ascent, signature outward-facing spaces (Magic Carpet, Sunset Bar, Resort Deck) are the scenic default when there’s no port clock to chase.</p>
+    <p class="blurb">A relaxing sea day on Celebrity Ascent — blue water, soft horizons, and ship time. Use it to reset after Sicily: pool/Solarium, Rooftop Garden, spa, or a long lunch. Signature outward-facing spaces (Magic Carpet, Sunset Bar, Resort Deck) are the scenic default when there’s no port clock to chase.</p>
     <figure class="photo">
       <img src="images/celebrity-ascent.jpg" alt="Celebrity Ascent at sea vibe" style="height:280px" />
       <figcaption>Celebrity Ascent — Wikimedia Commons · ND44 / Sakis Antoniou · CC BY 4.0</figcaption>
@@ -1195,11 +1300,13 @@ html.show-routemap section.rm-flag{display:block!important}
     <div class="details">
       <h3>Notes</h3>
       <ul>
-        <li>Half-day cabana: on sheet as question / ~$300 placeholder — <strong>not booked</strong></li>
-        <li>No tender/dock · optional Wi‑Fi / beverage / specialty packages are upsells only</li>
+        <li>A full day aboard to enjoy the ship between Sicily and Greece</li>
+        <li>No tender or dock today · optional spa or specialty dining if you want a treat</li>
       </ul>
     </div>
 <!-- tips:sea1 -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try</h3><ul>
         <li>Book one <strong>specialty dinner</strong> (Le Voyage / Cosmopolitan vibe)</li>
@@ -1213,6 +1320,7 @@ html.show-routemap section.rm-flag{display:block!important}
         <li>Review tomorrow’s Olympia timing (early call)</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -1222,7 +1330,7 @@ html.show-routemap section.rm-flag{display:block!important}
   <div class="day-head">
     <div class="day-date">Mon Jun 7, 2027 · Docked 8:00 am – 5:00 pm</div>
     <h2>Katakolon · Ancient Olympia</h2>
-    <div class="badges"><span class="badge hold">Hold $820</span></div>
+    <div class="badges"><span class="badge booked">Booked</span></div>
   </div>
   <div class="day-body">
     <p class="blurb">Tiny Ionian harbor town that exists largely for cruise guests—cafés on the waterfront, then a short inland transfer to <strong>Ancient Olympia</strong>, birthplace of the Olympic Games. The stadium starting blocks, Temple of Hera, and museum sculptures are the payoff; the vibe is dusty stone, olive hills, and “standing where athletes stood in 776 BC.”</p>
@@ -1233,7 +1341,8 @@ html.show-routemap section.rm-flag{display:block!important}
     <div class="details">
       <h3>Shore plan</h3>
       <ul>
-        <li>Private Olympia · Niki Olympic Tours · <strong>HOLD $820</strong></li>
+        <li>Niki Olympic Tours Private Olympia &amp; Wine Tasting, 8:30 am–2:30 pm · Emailed Voucher · <span class="badge booked">Booked</span></li>
+        <li>€550 cash due on the day of the tour</li>
         <li>Celebrity: docked <strong>8:00 am – 5:00 pm</strong> · village walkable; Olympia ~25–40 min by road</li>
       </ul>
     </div>
@@ -1244,6 +1353,8 @@ html.show-routemap section.rm-flag{display:block!important}
       <div class="map-links">OpenStreetMap · <a href="https://www.google.com/maps/search/?api=1&amp;query=Katakolo+cruise+port" target="_blank" rel="noopener">Google Maps · Katakolo</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Archaeological+Site+of+Olympia" target="_blank" rel="noopener">Ancient Olympia</a></div>
     </div>
 <!-- tips:katakolon -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try</h3><ul>
         <li><strong>Greek salad</strong> with real feta + olive oil</li>
@@ -1259,6 +1370,7 @@ html.show-routemap section.rm-flag{display:block!important}
         <li>Harbor stroll after the site — easy wind-down before all-aboard</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -1268,7 +1380,7 @@ html.show-routemap section.rm-flag{display:block!important}
   <div class="day-head">
     <div class="day-date">Tue Jun 8, 2027 · Docked 8:00 am – 6:00 pm</div>
     <h2>Corfu · Paleokastritsa</h2>
-    <div class="badges"><span class="badge tbd">Candidate $685</span></div>
+    <div class="badges"><span class="badge diy">DIY / Open</span></div>
   </div>
   <div class="day-body">
     <p class="blurb">Corfu mixes Venetian fortresses and pastel lanes in UNESCO Old Town with postcard coves at <strong>Paleokastritsa</strong> (cliffs, monasteries, glass-clear water). The island feels greener and more “Ionian garden” than Cycladic whitewash. Best day split: morning Paleokastritsa boat/beach, afternoon Liston / Spianada / Old Fortress.</p>
@@ -1279,7 +1391,7 @@ html.show-routemap section.rm-flag{display:block!important}
     <div class="details">
       <h3>Shore plan</h3>
       <ul>
-        <li>Paleokastritsa-style shore · Viator candidate · <strong>~$685</strong> — booking status unclear on sheet (TBD)</li>
+        <li>DIY / Open day — no pre-booked tour. Wander Old Town, the Liston, or Paleokastritsa at your own pace.</li>
         <li>Celebrity: docked <strong>8:00 am – 6:00 pm</strong> at New Port · Paleokastritsa ~30–45 min by road</li>
       </ul>
     </div>
@@ -1290,6 +1402,8 @@ html.show-routemap section.rm-flag{display:block!important}
       <div class="map-links">OpenStreetMap · <a href="https://www.google.com/maps/search/?api=1&amp;query=Corfu+New+Port" target="_blank" rel="noopener">Google Maps · Corfu New Port</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Paleokastritsa+Corfu" target="_blank" rel="noopener">Paleokastritsa</a></div>
     </div>
 <!-- tips:corfu -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try</h3><ul>
         <li><strong>Pastitsada</strong> — Corfu’s spiced meat + pasta classic</li>
@@ -1305,6 +1419,7 @@ html.show-routemap section.rm-flag{display:block!important}
         <li>Swim kit for Paleokastritsa — water is the point</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -1314,7 +1429,7 @@ html.show-routemap section.rm-flag{display:block!important}
   <div class="day-head">
     <div class="day-date">Wed Jun 9, 2027 · Docked 10:00 am – 7:00 pm</div>
     <h2>Split · Blue Lagoon &amp; Trogir</h2>
-    <div class="badges"><span class="badge tbd">Candidate $300+</span></div>
+    <div class="badges"><span class="badge diy">DIY / Open</span></div>
   </div>
   <div class="day-body">
     <p class="blurb">Split is one of the Adriatic’s easiest walk-off ports: palm-lined <strong>Riva</strong> leads straight into living <strong>Diocletian’s Palace</strong>—Roman cellars, peristyle, and cafés inside a 4th-century retirement fortress. For a boat day, operators run <strong>Blue Lagoon</strong> swims plus UNESCO <strong>Trogir</strong>’s compact marble old town. Vibe: Roman stone + modern promenade energy.</p>
@@ -1331,8 +1446,8 @@ html.show-routemap section.rm-flag{display:block!important}
     <div class="details">
       <h3>Shore plan</h3>
       <ul>
-        <li>Splitilicious Blue Lagoon / Trogir · Viator candidate · <strong>~$300–415</strong> (sheet ~$300) — status TBD</li>
-        <li>Also DIY Diocletian’s Palace on foot from the pier (~5–10 min)</li>
+        <li>DIY / Open day — no pre-booked tour. Diocletian’s Palace is a short walk from the pier, with Blue Lagoon or Trogir as optional extras.</li>
+        <li>Diocletian’s Palace on foot from the pier (~5–10 min)</li>
         <li>Celebrity: docked <strong>10:00 am – 7:00 pm</strong> · usually alongside near the Riva</li>
       </ul>
     </div>
@@ -1343,6 +1458,8 @@ html.show-routemap section.rm-flag{display:block!important}
       <div class="map-links">OpenStreetMap · <a href="https://www.google.com/maps/search/?api=1&amp;query=Diocletian%27s+Palace+Split" target="_blank" rel="noopener">Google Maps · Diocletian’s Palace</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Blue+Lagoon+Trogir" target="_blank" rel="noopener">Blue Lagoon</a></div>
     </div>
 <!-- tips:split -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try</h3><ul>
         <li><strong>Gregada / fish stew</strong> or simply grilled catch of the day</li>
@@ -1358,6 +1475,7 @@ html.show-routemap section.rm-flag{display:block!important}
         <li>Easy walk-off port — no need to rush a shuttle for Old Town</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -1366,8 +1484,8 @@ html.show-routemap section.rm-flag{display:block!important}
 <div class="day-card">
   <div class="day-head">
     <div class="day-date">Thu Jun 10, 2027 · Docked 8:00 am – 6:00 pm</div>
-    <h2>Bar → Historic Kotor</h2>
-    <div class="badges"><span class="badge booked">Booked · Celebrity</span></div>
+    <h2>Kotor (Bar)</h2>
+    <div class="badges"><span class="badge booked">Booked</span></div>
   </div>
   <div class="day-body">
     <p class="blurb"><strong>Bar</strong> is Montenegro’s main commercial seaport—sunny waterfront and olive country—but the scenic jackpot is the fjord-like <strong>Bay of Kotor</strong>. Historic Kotor’s walled lanes, cathedral square, and fortress stairs deliver the Venetian Adriatic postcard. Expect a coach day (~1.5–2+ hours each way depending on traffic).</p>
@@ -1384,7 +1502,7 @@ html.show-routemap section.rm-flag{display:block!important}
     <div class="details">
       <h3>Shore plan</h3>
       <ul>
-        <li><strong>BOOKED</strong> — Celebrity “Destination Highlight: Historic Kotor” excursion, 8:45 am · Carter, Alexis &amp; Asher</li>
+        <li>Celebrity Kotor Highlights, 8:45 am–4:00 pm · <span class="badge booked">Booked</span></li>
         <li>Celebrity: docked at Bar <strong>8:00 am – 6:00 pm</strong> · industrial port; shuttle common to town “zero point”</li>
         <li>Kotor is an excursion — not a walk from the pier</li>
       </ul>
@@ -1396,6 +1514,8 @@ html.show-routemap section.rm-flag{display:block!important}
       <div class="map-links">OpenStreetMap · <a href="https://www.google.com/maps/search/?api=1&amp;query=Port+of+Bar+Montenegro" target="_blank" rel="noopener">Google Maps · Port of Bar</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Kotor+Old+Town" target="_blank" rel="noopener">Kotor Old Town</a></div>
     </div>
 <!-- tips:bar -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try</h3><ul>
         <li><strong>Njeguški pršut</strong> (smoke-cured ham) + local cheese</li>
@@ -1411,6 +1531,7 @@ html.show-routemap section.rm-flag{display:block!important}
         <li>Bar port is industrial — use the shuttle; don’t wander with a tight clock</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -1420,7 +1541,7 @@ html.show-routemap section.rm-flag{display:block!important}
   <div class="day-head">
     <div class="day-date">Fri Jun 11, 2027 · Docked 8:00 am – 6:00 pm</div>
     <h2>Dubrovnik · Walls &amp; Cable Car</h2>
-    <div class="badges"><span class="badge tbd">DIY</span></div>
+    <div class="badges"><span class="badge booked">Booked</span></div>
   </div>
   <div class="day-body">
     <p class="blurb">Dubrovnik’s limestone <strong>Old Town</strong> and circuit of <strong>city walls</strong> are the Adriatic’s headline act—terracotta roofs, cliff drops to the sea, and Stradun’s marble parade. The <strong>Srđ cable car</strong> buys the wide bay panorama when legs are done with stairs. Go early or late if possible; mid-day wall walks in June heat + ship crowds are intense.</p>
@@ -1431,7 +1552,7 @@ html.show-routemap section.rm-flag{display:block!important}
     <div class="details">
       <h3>Shore plan</h3>
       <ul>
-        <li>DIY: city walls, cable car, Game of Thrones photo spots — no paid tour confirmation on sheet</li>
+        <li>Dubrovnik Walking Tours — Walk the Walls &amp; Game of Thrones, 8:15 am–11:15 am · <span class="badge booked">Booked</span></li>
         <li>Celebrity: docked <strong>8:00 am – 6:00 pm</strong> at <strong>Gruž</strong> (~3 km from Old Town) — bus/taxi/shuttle to Pile Gate</li>
       </ul>
     </div>
@@ -1442,6 +1563,8 @@ html.show-routemap section.rm-flag{display:block!important}
       <div class="map-links">OpenStreetMap · <a href="https://www.google.com/maps/search/?api=1&amp;query=Port+of+Dubrovnik+Gru%C5%BE" target="_blank" rel="noopener">Google Maps · Gruž port</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Pile+Gate+Dubrovnik" target="_blank" rel="noopener">Pile Gate</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Dubrovnik+Cable+Car" target="_blank" rel="noopener">Cable car</a></div>
     </div>
 <!-- tips:dubrovnik -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try</h3><ul>
         <li><strong>Fresh oysters / mussels</strong> from nearby beds if on menus</li>
@@ -1457,6 +1580,7 @@ html.show-routemap section.rm-flag{display:block!important}
         <li>Cash for wall tickets; water + hat mandatory</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -1466,19 +1590,21 @@ html.show-routemap section.rm-flag{display:block!important}
   <div class="day-head">
     <div class="day-date">Sat Jun 12, 2027 · At sea</div>
     <h2>Sea Day · Adriatic Transit</h2>
-    <div class="badges"><span class="badge tbd">Cabana TBD</span></div>
+    <div class="badges"><span class="badge booked">Sea day</span></div>
   </div>
   <div class="day-body">
-    <p class="blurb">Second sea day — reset before Naples. Pool deck, spa, specialty dining, or a quiet corner of the Rooftop Garden. Same cabana question as Jun 6 if you still want a half-day hold on a daybed.</p>
+    <p class="blurb">A relaxing sea day on Celebrity Ascent — reset before Naples. Pool deck, spa, specialty dining, or a quiet corner of the Rooftop Garden.</p>
     <figure class="photo">
       <img src="images/celebrity-ascent.jpg" alt="Celebrity Ascent" style="height:240px" />
       <figcaption>Celebrity Ascent — Wikimedia Commons · CC BY 4.0</figcaption>
     </figure>
     <div class="details">
       <h3>Notes</h3>
-      <ul><li>Cabana still <strong>TBD / not booked</strong> on planner sheet</li></ul>
+      <ul><li>A full day aboard before the Naples port call</li></ul>
     </div>
 <!-- tips:sea2 -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try</h3><ul>
         <li>Use the sea day for the <strong>specialty restaurant</strong> you skipped</li>
@@ -1487,10 +1613,11 @@ html.show-routemap section.rm-flag{display:block!important}
       </ul></div>
       <div class="tip-col miss"><h3>Don't miss</h3><ul>
         <li>Pack bags early for disembark two mornings later</li>
-        <li>Confirm <strong>Naples tour / Pompeii</strong> timing tonight</li>
+        <li>Review tomorrow’s Pompeii, Sorrento &amp; Amalfi timing tonight</li>
         <li>Sunset on deck — last Adriatic evening vibe</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -1500,7 +1627,7 @@ html.show-routemap section.rm-flag{display:block!important}
   <div class="day-head">
     <div class="day-date">Sun Jun 13, 2027 · Docked 7:00 am – 6:00 pm</div>
     <h2>Naples · Pompeii / Sorrento / Amalfi</h2>
-    <div class="badges"><span class="badge hold">Hold $1,025</span></div>
+    <div class="badges"><span class="badge booked">Booked</span></div>
   </div>
   <div class="day-body">
     <p class="blurb">Naples is loud, delicious, and Vesuvius-framed—pizza homeland and gateway to <strong>Pompeii</strong>’s frozen Roman streets. A classic coast day stacks ruins with <strong>Sorrento</strong> cliffs and the hairpin drama of <strong>Amalfi / Positano</strong>; it’s a long, scenic grind, so prioritize 2–3 stops max. Build generous return buffer before all-aboard.</p>
@@ -1517,7 +1644,7 @@ html.show-routemap section.rm-flag{display:block!important}
     <div class="details">
       <h3>Shore plan</h3>
       <ul>
-        <li>Private Pompeii / Sorrento / Amalfi · ItalyTours.EU · <strong>HOLD $1,025</strong></li>
+        <li>ItalyTours.EU Private Pompeii, Sorrento &amp; Amalfi Coast Tour, 8:15 am–4:15 pm · confirmation <span class="mono">Jenson-06-13-PSA</span> · <span class="badge booked">Booked</span></li>
         <li>Celebrity: docked <strong>7:00 am – 6:00 pm</strong> at Stazione Marittima · Amalfi roads are slow</li>
       </ul>
     </div>
@@ -1528,6 +1655,8 @@ html.show-routemap section.rm-flag{display:block!important}
       <div class="map-links">OpenStreetMap · <a href="https://www.google.com/maps/search/?api=1&amp;query=Stazione+Marittima+Napoli" target="_blank" rel="noopener">Google Maps · Naples port</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Pompeii+Archaeological+Park" target="_blank" rel="noopener">Pompeii</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Positano" target="_blank" rel="noopener">Positano</a></div>
     </div>
 <!-- tips:naples -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try</h3><ul>
         <li><strong>Pizza Napoletana</strong> — Margherita or Marinara from a classic oven</li>
@@ -1543,6 +1672,7 @@ html.show-routemap section.rm-flag{display:block!important}
         <li>All-aboard discipline — last port night before 5 am arrival</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -1552,7 +1682,7 @@ html.show-routemap section.rm-flag{display:block!important}
   <div class="day-head">
     <div class="day-date">Mon Jun 14, 2027 · Arrive 5:00 am · Disembark</div>
     <h2>Civitavecchia → Home</h2>
-    <div class="badges"><span class="badge booked">Carter booked to Oklahoma City</span><span class="badge booked">Brooklyn booked to Seattle</span><span class="badge tbd">Others TBD</span></div>
+    <div class="badges"><span class="badge booked">Booked</span></div>
   </div>
   <div class="day-body">
     <p class="blurb">Same port as embarkation, different energy: early bags, immigration/security flow, and transfers to FCO. Celebrity lists arrival <strong>5:00 am</strong>—plan airport connections with lag for disembark waves and ~60–90 minutes to Fiumicino in normal traffic.</p>
@@ -1563,9 +1693,10 @@ html.show-routemap section.rm-flag{display:block!important}
     <div class="details">
       <h3>Flights home</h3>
       <ul>
-        <li><strong>Brooklyn</strong> — DL 325 Rome Fiumicino 12:20 pm → Seattle 3:30 pm, Mon Jun 14 · <span class="badge booked">Booked</span> — then Seattle → Oklahoma City · <span class="badge tbd">TBD · not booked yet</span></li>
-        <li><strong>Carter</strong> — DL 325 Rome Fiumicino 12:20 pm → Seattle 3:30 pm, Mon Jun 14 · <span class="badge booked">Booked</span> — then Alaska AS 556 Seattle 6:24 pm → Oklahoma City 11:59 pm · <span class="badge booked">Booked</span></li>
-        <li><strong>Bill, Kelli, Asher, Alexis</strong> — flights home not confirmed yet · TBD</li>
+        <li><strong>Bill &amp; Kelli</strong> — Delta, Rome Fiumicino 12:20 pm → Spokane 6:48 pm, Mon Jun 14 · confirmation <span class="mono">G8NWCX</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Asher &amp; Alexis</strong> — Delta, Rome Fiumicino 12:20 pm → Spokane 6:48 pm, Mon Jun 14 · confirmation <span class="mono">G85YOM</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Brooklyn</strong> — DL 325 Rome Fiumicino 12:20 pm → Seattle 3:30 pm · confirmation <span class="mono">G7G8LN</span>, then Alaska Seattle 6:24 pm → Oklahoma City 11:59 pm · confirmation <span class="mono">YWLZVM</span> · <span class="badge booked">Booked</span></li>
+        <li><strong>Carter</strong> — DL 325 Rome Fiumicino 12:20 pm → Seattle 3:30 pm · confirmation <span class="mono">G6LGX5</span>, then Alaska AS 556 Seattle 6:24 pm → Oklahoma City 11:59 pm · confirmation <span class="mono">WNCHRS</span> · <span class="badge booked">Booked</span></li>
         <li>Allow buffer after 5:00 am arrival for luggage &amp; transfer to FCO</li>
       </ul>
     </div>
@@ -1576,6 +1707,8 @@ html.show-routemap section.rm-flag{display:block!important}
       <div class="map-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Civitavecchia+cruise+terminal" target="_blank" rel="noopener">Google Maps · Civitavecchia cruise terminal</a></div>
     </div>
 <!-- tips:home -->
+    <details class="tips-fold">
+      <summary>Must-try / Don't miss</summary>
     <div class="local-tips">
       <div class="tip-col food"><h3>Must-try</h3><ul>
         <li>Airport espresso + a last <strong>cornetto / pastry</strong> before the long haul</li>
@@ -1584,9 +1717,10 @@ html.show-routemap section.rm-flag{display:block!important}
       <div class="tip-col miss"><h3>Don't miss</h3><ul>
         <li>Ship arrives <strong>5:00 am</strong> — bags out the night before</li>
         <li>~60–90+ min to FCO in traffic; build lag for disembark waves</li>
-        <li>Confirm flights home for Bill, Kelli, Asher &amp; Alexis, and Brooklyn’s Seattle → Oklahoma City leg</li>
+        <li>Keep boarding passes handy for the FCO connections home</li>
       </ul></div>
     </div>
+    </details>
 </div>
 </div>
 </section>
@@ -1594,7 +1728,7 @@ html.show-routemap section.rm-flag{display:block!important}
 <footer>
   <p><strong>Jenson family · Europe 2027</strong> · Celebrity Ascent package <span class="mono">AT10M397</span> · sail 2027-06-04.</p>
   <p>Photos from Wikimedia Commons (see captions). Port times from Celebrity / CruiseTimetables. Deck plans linked to official Celebrity interactive maps — staterooms 11150 (Bill &amp; Kelli) and 11142 (Alexis &amp; Asher) on Deck 11, 10173 (Brooklyn &amp; Carter) on Deck 10.</p>
-  <p>No invented bookings. Updated Dec 7, 2026 with the latest flight and cruise details.</p>
+  <p>Updated Dec 21, 2026 with the latest flight, hotel, and tour details.</p>
   <p style="margin-top:1rem"><a href="#overview">Back to top</a></p>
 </footer>
 </div>
@@ -1611,11 +1745,12 @@ html.show-routemap section.rm-flag{display:block!important}
     var d = Math.floor(s / 86400); s -= d * 86400;
     var h = Math.floor(s / 3600); s -= h * 3600;
     var m = Math.floor(s / 60); s -= m * 60;
+    var mobile = window.matchMedia && window.matchMedia("(max-width: 720px)").matches;
     el.innerHTML =
       '<div class="cd-unit" data-u="day"><b>' + d + '</b><i>d</i></div>' +
       '<div class="cd-unit" data-u="hr"><b>' + pad(h) + '</b><i>h</i></div>' +
       '<div class="cd-unit" data-u="min"><b>' + pad(m) + '</b><i>m</i></div>' +
-      '<div class="cd-unit" data-u="sec"><b>' + pad(s) + '</b><i>s</i></div>';
+      (mobile ? '' : '<div class="cd-unit" data-u="sec"><b>' + pad(s) + '</b><i>s</i></div>');
   }
   function tick() {
     document.querySelectorAll(".cd-card[data-target]").forEach(function (card) {

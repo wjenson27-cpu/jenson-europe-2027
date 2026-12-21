@@ -41,17 +41,13 @@ var html='<p class="wm-kicker">Where everyone starts &amp; every stop along the 
  '<li><button type="button" class="wm-chip" aria-pressed="false" data-t="all" style="--c:#1F8A8A"><i></i>Cruise (all 6)</button></li></ul>'+
  '<div class="wm-frame" id="wm-main"></div>'+
  '<div class="wm-key"><span><svg viewBox="0 0 34 8"><path d="M2 4H32" stroke="#1F3355" stroke-width="3"/></svg>Booked flight</span>'+
- '<span><svg viewBox="0 0 34 8"><path d="M2 4H32" stroke="#1F3355" stroke-width="3" stroke-dasharray="7 5"/></svg>Planned, not booked</span>'+
- '<span><svg viewBox="0 0 34 8"><path d="M2 4H32" stroke="#8C8676" stroke-width="2.4" stroke-dasharray="5 5"/></svg>TBD (unconfirmed) · ?</span>'+
  '<span><svg viewBox="0 0 34 8"><path d="M2 4H32" stroke="#1F8A8A" stroke-width="3" stroke-dasharray="1 5" stroke-linecap="round"/></svg>Cruise</span></div>'+
  '<div class="wm-grid"><div><h3>The cruise loop · Jun 4–14</h3><div class="wm-frame" id="wm-med"></div></div>'+
- '<div><h3>Miles traveled <small style="font:600 .8rem Nunito Sans">≈ approximate</small></h3><table class="wm-table"><thead><tr><th>Traveler</th><th>Confirmed legs</th><th style="text-align:right">Miles ≈</th></tr></thead><tbody>'+
- T.map(function(t){var n=t.legs.filter(function(l){return l.status==='confirmed'}).length, x=t.legs.length-n;
-   return '<tr data-t="'+t.id+'"><td data-l="Traveler"><span class="wm-sw" style="background:'+t.color+'"></span>'+t.name+(t.people>1?' <small>(each)</small>':'')+'</td><td data-l="Legs">'+n+' confirmed'+(x?' · '+x+' TBD/planned not counted':'')+'</td><td class="num" data-l="Miles">≈ '+fmt(t.total)+' mi</td></tr>'}).join('')+
+ '<div><h3>Miles traveled <small style="font:600 .8rem Nunito Sans">≈ approximate</small></h3><table class="wm-table"><thead><tr><th>Traveler</th><th>Booked legs</th><th style="text-align:right">Miles ≈</th></tr></thead><tbody>'+
+ T.map(function(t){var n=t.legs.filter(function(l){return l.status==='confirmed'}).length;
+   return '<tr data-t="'+t.id+'"><td data-l="Traveler"><span class="wm-sw" style="background:'+t.color+'"></span>'+t.name+(t.people>1?' <small>(each)</small>':'')+'</td><td data-l="Legs">'+n+' booked</td><td class="num" data-l="Miles">≈ '+fmt(t.total)+' mi</td></tr>'}).join('')+
  '<tr class="fam"><td data-l="Family">Family total</td><td data-l="How">6 travelers, person-miles</td><td class="num" data-l="Miles">≈ '+fmt(D.family)+' mi</td></tr></tbody></table>'+
- '<p class="wm-note">Great-circle (haversine) miles between airports. Cruise legs are port-to-port <em>as the crow flies</em> (≈ '+fmt(T[0].legs.filter(function(l){return l.mode==="cruise"}).reduce(function(s,l){return s+l.mi},0))+' mi per person). Rome ↔ Civitavecchia transfers not counted. <strong>TBD and unbooked legs are excluded</strong>, so totals will grow once those are confirmed.</p></div></div>'+
- '<div class="wm-tbd"><strong>Still TBD on this map</strong><ul>'+
- T.map(function(t){return t.legs.filter(function(l){return l.status!=='confirmed'}).map(function(l){return '<li><b>'+t.name+'</b> · '+(D.pl[l.a]||'?')+' → '+(D.pl[l.b]||'?')+' ('+l.date+'): '+l.src+'</li>'}).join('')}).join('')+'</ul></div>';
+ '<p class="wm-note">Great-circle (haversine) miles between airports. Cruise legs are port-to-port <em>as the crow flies</em> (≈ '+fmt(T[0].legs.filter(function(l){return l.mode==="cruise"}).reduce(function(s,l){return s+l.mi},0))+' mi per person). Rome ↔ Civitavecchia transfers not counted. Every flight leg on this map is booked.</p></div></div>';
 root.innerHTML=html;
 document.getElementById('wm-main').appendChild(draw(D.main,0,{key:'m',label:'Map from North America to Europe showing each traveler\'s flights',
   pins:['GEG','SEA','OKC','PHX','LHR','FCO'],
